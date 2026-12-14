@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RN 的作品集</title>
+<meta name="description" content="RN 的作品集：江湖倖存者、AI 辦公室求生記、星軌計時器，還有即將上線的股市資訊站。">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="RN 的作品集">
+<meta property="og:description" content="遊戲、運動小工具跟投資資訊，全部從這裡進去。">
+<meta property="og:image" content="img/jianghu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fafafa;--fg:#1d1d1f;--muted:#6e6e73;--tag:#86868b;--card:#fff;--line:#e8e8ed;--link:#0071e3;--thumb:#f0f0f2;--ph1:#eef1f5;--ph2:#e3e7ee;--bar:#b9c2d0;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06);--shadow-h:0 2px 4px rgba(0,0,0,.05),0 16px 36px rgba(0,0,0,.1);--badge:rgba(29,29,31,.8)}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+a{-webkit-tap-highlight-color:rgba(0,113,227,.15)}
+.nav{width:100%;max-width:1120px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) 12px max(28px,env(safe-area-inset-left));display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted)}
+.nav .logo{font-weight:700;color:var(--fg);font-size:16px;letter-spacing:.5px}
+.nav a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:56px max(28px,env(safe-area-inset-right)) 32px max(28px,env(safe-area-inset-left));flex:1}
+header.hero{text-align:center;margin-bottom:56px}
+h1{font-size:48px;font-weight:700;letter-spacing:-.5px}
+.sub{color:var(--muted);font-size:18px;margin-top:14px}
+.mbr{display:none}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:var(--card);border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+a.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-h)}
+a.card:focus-visible,.nav a:focus-visible,.foot a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+a.card:active{transform:scale(.985)}
+.thumb{aspect-ratio:4/3.4;overflow:hidden;background:var(--thumb);position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.info{padding:20px 22px 22px}
+.tag{font-size:12px;color:var(--tag);letter-spacing:1px}
+h2{font-size:20px;margin:6px 0 6px;font-weight:650}
+.info p{font-size:14px;color:var(--muted);line-height:1.55}
+.go{display:inline-block;margin-top:14px;font-size:14px;color:var(--link);font-weight:500}
+.soon{cursor:default}
+.soon .go{color:var(--tag)}
+.ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,var(--ph1),var(--ph2))}
+.bars{display:flex;align-items:flex-end;gap:10px;height:50%}
+.bars i{width:14px;border-radius:4px 4px 0 0;background:var(--bar);display:block}
+.bars i:nth-child(1){height:40%}.bars i:nth-child(2){height:62%}.bars i:nth-child(3){height:50%}.bars i:nth-child(4){height:78%}.bars i:nth-child(5){height:60%}.bars i:nth-child(6){height:92%}
+.badge{position:absolute;top:14px;right:14px;background:var(--badge);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.foot{width:100%;max-width:1120px;margin:40px auto 0;padding:20px max(28px,env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left));border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--tag)}
+.foot a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.foot a:hover,.nav a:hover{color:var(--fg)}
+@media(prefers-color-scheme:dark){
+ :root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--tag:#8e8e93;--card:#1c1c1e;--line:#2c2c2e;--link:#2997ff;--thumb:#2c2c2e;--ph1:#2c2c2e;--ph2:#242426;--bar:#545458;--shadow:0 0 0 1px rgba(255,255,255,.06);--shadow-h:0 0 0 1px rgba(255,255,255,.14);--badge:rgba(235,235,245,.22)}
+ .badge{color:#fff}
+}
+@media(min-width:961px){.wrap{padding-top:40px}header.hero{margin-bottom:40px}.foot{margin-top:24px}}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+ .nav{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));padding-bottom:6px}
+ .wrap{padding:24px max(20px,env(safe-area-inset-right)) 16px max(20px,env(safe-area-inset-left))}
+ header.hero{text-align:left;margin-bottom:24px}
+ h1{font-size:34px}.sub{font-size:16px;margin-top:8px}
+ .mbr{display:inline}
+ .grid{grid-template-columns:1fr;gap:16px}
+ .card{flex-direction:row;border-radius:18px;min-height:132px}
+ .thumb{width:124px;flex:none;aspect-ratio:auto;min-height:132px}
+ .info{padding:16px;min-width:0}
+ h2{font-size:18px}
+ .go{margin-top:10px}
+ .bars{gap:5px}.bars i{width:8px}
+ .badge{top:8px;right:8px;font-size:11px;padding:3px 8px}
+ .foot{margin-top:24px;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<nav class="nav"><span class="logo">RN</span><a href="https://github.com/rn367muscle-code">GitHub</a></nav>
+<main class="wrap">
+<header class="hero"><h1>RN 的作品集</h1><p class="sub">遊戲、運動小工具跟投資資訊，<br class="mbr">全部從這裡進去。</p></header>
+<section class="grid">
+  <a class="card" href="https://rn367muscle-code.github.io/jianghu-survivor-sample/">
+    <div class="thumb"><img src="img/jianghu.jpg" alt="江湖倖存者 開始畫面" width="780" height="1328"></div>
+    <div class="info"><span class="tag">武俠遊戲</span><h2>江湖倖存者</h2><p>古風武俠倖存者網頁遊戲</p><span class="go">進入 →</span></div>
+  </a>
+  <a class="card" href="https://rn367muscle-code.github.io/ai-office-survivors/">
+    <div class="thumb"><img src="img/office.jpg" alt="AI 辦公室求生記 角色選擇畫面" width="780" height="1328" loading="lazy"></div>
+    <div class="info"><span class="tag">倖存者遊戲</span><h2>AI 辦公室求生記</h2><p>辦公室題材的倖存者網頁遊戲</p><span class="go">進入 →</span></div>
+  </a>
+  <a class="card" href="https://rn367muscle-code.github.io/galaxy-interval-timer/">
+    <div class="thumb"><img src="img/timer.jpg" alt="星軌計時器 設定畫面" width="780" height="1328" loading="lazy"></div>
+    <div class="info"><span class="tag">運動工具</span><h2>星軌計時器</h2><p>Galaxy Interval Timer・間歇運動計時 PWA</p><span class="go">進入 →</span></div>
+  </a>
+  <div class="card soon" aria-disabled="true">
+    <div class="thumb ph"><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="badge">即將上線</span></div>
+    <div class="info"><span class="tag">投資工具</span><h2>股市資訊站</h2><p>持股、自選股與盤前日報</p><span class="go">即將上線</span></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><span>RN 的作品集</span><a href="https://github.com/rn367muscle-code">GitHub：rn367muscle-code</a><span>© 2026</span></footer>
+</body>
+</html>
